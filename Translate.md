@@ -3,6 +3,8 @@
 
 1. visit http://www.onyx-international.com:3000/
 2. choose the project that you want to translate,  make sure you're using correct branch. so far, please translate release branch, the dev branch is mainly for development.
+
+
 3. choose the language that you want to translate
 4. translate the text, once finish one string, click the next. it will automatically goto the next not translated string.
 5. once you finish all string, click complete
