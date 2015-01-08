@@ -6,6 +6,10 @@
 ![projects](images/project.png)
 
 3. choose the language that you want to translate
+![](images/language.png)
+
 4. translate the text, once finish one string, click the next. it will automatically goto the next not translated string.
+![](images/next.png)
+
 5. once you finish all string, click complete
 6. notify developer so we can download the strings and merge to our android repository
