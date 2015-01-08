@@ -12,4 +12,6 @@
 ![](images/next.png)
 
 5. once you finish all string, click complete
+
+![](images/complete.png)
 6. notify developer so we can download the strings and merge to our android repository
